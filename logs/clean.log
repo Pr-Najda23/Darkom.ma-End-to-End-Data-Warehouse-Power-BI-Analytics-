@@ -1,0 +1,14 @@
+2026-05-20 11:20:03,013 - INFO - Début du pipeline CLEAN.
+2026-05-20 11:29:23,180 - INFO - ===== START CLEAN LAYER =====
+2026-05-20 11:29:23,368 - INFO - Table clean créée
+2026-05-20 11:29:23,417 - INFO - 1508 lignes chargées depuis staging
+2026-05-20 11:29:23,780 - INFO - 1489 lignes nettoyées insérées
+2026-05-20 11:29:23,780 - INFO - ===== CLEAN LAYER SUCCESS =====
+2026-05-20 11:34:28,780 - INFO - ===== START CLEAN LAYER =====
+2026-05-20 11:34:28,994 - INFO - Clean table created
+2026-05-20 11:34:29,046 - INFO - 1508 lignes chargées
+2026-05-20 11:34:29,352 - INFO - 1413 lignes nettoyées insérées
+2026-05-20 11:40:03,800 - INFO - ===== START CLEAN LAYER =====
+2026-05-20 11:40:03,964 - INFO - Clean table created
+2026-05-20 11:40:04,013 - INFO - 1508 lignes chargées
+2026-05-20 11:40:04,446 - INFO - 1413 lignes insérées en clean

@@ -1,0 +1,298 @@
+2026-05-20 14:43:15,943 - INFO - START BI LOAD
+2026-05-20 14:43:16,616 - ERROR - BI LOAD ERROR: Execution failed on sql 'INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (:date_publication, :annee_publication, :mois_publication, :trimestre_publication)': (psycopg2.errors.UndefinedColumn) ERREUR:  la colonne « annee_publication » de la relation « dim_date » n'existe pas
+LINE 1: INSERT INTO bi_schema.dim_date (date_publication, annee_publ...
+                                                          ^
+
+[SQL: INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (%(date_publication__0)s, %(annee_publication__0)s, %(mois_publication__0)s, %(trimestre_publication__0)s), (%(date_publication__1)s, ... 71477 characters truncated ... ation__621)s, %(annee_publication__621)s, %(mois_publication__621)s, %(trimestre_publication__621)s)]
+[parameters: {'date_publication__0': datetime.date(2023, 5, 5), 'mois_publication__0': 5, 'trimestre_publication__0': 2, 'annee_publication__0': 2023, 'date_publication__1': datetime.date(2023, 8, 20), 'mois_publication__1': 8, 'trimestre_publication__1': 3, 'annee_publication__1': 2023, 'date_publication__2': datetime.date(2023, 6, 20), 'mois_publication__2': 6, 'trimestre_publication__2': 2, 'annee_publication__2': 2023, 'date_publication__3': datetime.date(2024, 1, 21), 'mois_publication__3': 1, 'trimestre_publication__3': 1, 'annee_publication__3': 2024, 'date_publication__4': datetime.date(2024, 3, 19), 'mois_publication__4': 3, 'trimestre_publication__4': 1, 'annee_publication__4': 2024, 'date_publication__5': datetime.date(2023, 6, 12), 'mois_publication__5': 6, 'trimestre_publication__5': 2, 'annee_publication__5': 2023, 'date_publication__6': datetime.date(2023, 8, 17), 'mois_publication__6': 8, 'trimestre_publication__6': 3, 'annee_publication__6': 2023, 'date_publication__7': datetime.date(2024, 10, 16), 'mois_publication__7': 10, 'trimestre_publication__7': 4, 'annee_publication__7': 2024, 'date_publication__8': datetime.date(2024, 9, 12), 'mois_publication__8': 9, 'trimestre_publication__8': 3, 'annee_publication__8': 2024, 'date_publication__9': datetime.date(2023, 12, 8), 'mois_publication__9': 12, 'trimestre_publication__9': 4, 'annee_publication__9': 2023, 'date_publication__10': datetime.date(2023, 2, 4), 'mois_publication__10': 2, 'trimestre_publication__10': 1, 'annee_publication__10': 2023, 'date_publication__11': datetime.date(2024, 2, 12), 'mois_publication__11': 2, 'trimestre_publication__11': 1, 'annee_publication__11': 2024, 'date_publication__12': datetime.date(2023, 7, 15), 'mois_publication__12': 7 ... 2388 parameters truncated ... 'trimestre_publication__609': 3, 'annee_publication__609': 2023, 'date_publication__610': datetime.date(2023, 6, 15), 'mois_publication__610': 6, 'trimestre_publication__610': 2, 'annee_publication__610': 2023, 'date_publication__611': datetime.date(2023, 1, 29), 'mois_publication__611': 1, 'trimestre_publication__611': 1, 'annee_publication__611': 2023, 'date_publication__612': datetime.date(2024, 8, 1), 'mois_publication__612': 8, 'trimestre_publication__612': 3, 'annee_publication__612': 2024, 'date_publication__613': datetime.date(2023, 12, 15), 'mois_publication__613': 12, 'trimestre_publication__613': 4, 'annee_publication__613': 2023, 'date_publication__614': datetime.date(2023, 8, 22), 'mois_publication__614': 8, 'trimestre_publication__614': 3, 'annee_publication__614': 2023, 'date_publication__615': datetime.date(2024, 1, 31), 'mois_publication__615': 1, 'trimestre_publication__615': 1, 'annee_publication__615': 2024, 'date_publication__616': datetime.date(2023, 7, 6), 'mois_publication__616': 7, 'trimestre_publication__616': 3, 'annee_publication__616': 2023, 'date_publication__617': datetime.date(2024, 9, 6), 'mois_publication__617': 9, 'trimestre_publication__617': 3, 'annee_publication__617': 2024, 'date_publication__618': datetime.date(2024, 8, 16), 'mois_publication__618': 8, 'trimestre_publication__618': 3, 'annee_publication__618': 2024, 'date_publication__619': datetime.date(2024, 2, 15), 'mois_publication__619': 2, 'trimestre_publication__619': 1, 'annee_publication__619': 2024, 'date_publication__620': datetime.date(2024, 10, 22), 'mois_publication__620': 10, 'trimestre_publication__620': 4, 'annee_publication__620': 2024, 'date_publication__621': datetime.date(2023, 8, 30), 'mois_publication__621': 8, 'trimestre_publication__621': 3, 'annee_publication__621': 2023}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-20 14:52:08,066 - INFO - START BI LOAD
+2026-05-20 14:52:08,338 - ERROR - \u274c BI LOAD ERROR: Execution failed on sql 'INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (:date_publication, :annee_publication, :mois_publication, :trimestre_publication)': (psycopg2.errors.UndefinedColumn) ERREUR:  la colonne « annee_publication » de la relation « dim_date » n'existe pas
+LINE 1: INSERT INTO bi_schema.dim_date (date_publication, annee_publ...
+                                                          ^
+
+[SQL: INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (%(date_publication__0)s, %(annee_publication__0)s, %(mois_publication__0)s, %(trimestre_publication__0)s), (%(date_publication__1)s, ... 71477 characters truncated ... ation__621)s, %(annee_publication__621)s, %(mois_publication__621)s, %(trimestre_publication__621)s)]
+[parameters: {'date_publication__0': datetime.date(2023, 5, 5), 'mois_publication__0': 5, 'annee_publication__0': 2023, 'trimestre_publication__0': 2, 'date_publication__1': datetime.date(2023, 8, 20), 'mois_publication__1': 8, 'annee_publication__1': 2023, 'trimestre_publication__1': 3, 'date_publication__2': datetime.date(2023, 6, 20), 'mois_publication__2': 6, 'annee_publication__2': 2023, 'trimestre_publication__2': 2, 'date_publication__3': datetime.date(2024, 1, 21), 'mois_publication__3': 1, 'annee_publication__3': 2024, 'trimestre_publication__3': 1, 'date_publication__4': datetime.date(2024, 3, 19), 'mois_publication__4': 3, 'annee_publication__4': 2024, 'trimestre_publication__4': 1, 'date_publication__5': datetime.date(2023, 6, 12), 'mois_publication__5': 6, 'annee_publication__5': 2023, 'trimestre_publication__5': 2, 'date_publication__6': datetime.date(2023, 8, 17), 'mois_publication__6': 8, 'annee_publication__6': 2023, 'trimestre_publication__6': 3, 'date_publication__7': datetime.date(2024, 10, 16), 'mois_publication__7': 10, 'annee_publication__7': 2024, 'trimestre_publication__7': 4, 'date_publication__8': datetime.date(2024, 9, 12), 'mois_publication__8': 9, 'annee_publication__8': 2024, 'trimestre_publication__8': 3, 'date_publication__9': datetime.date(2023, 12, 8), 'mois_publication__9': 12, 'annee_publication__9': 2023, 'trimestre_publication__9': 4, 'date_publication__10': datetime.date(2023, 2, 4), 'mois_publication__10': 2, 'annee_publication__10': 2023, 'trimestre_publication__10': 1, 'date_publication__11': datetime.date(2024, 2, 12), 'mois_publication__11': 2, 'annee_publication__11': 2024, 'trimestre_publication__11': 1, 'date_publication__12': datetime.date(2023, 7, 15), 'mois_publication__12': 7 ... 2388 parameters truncated ... 'annee_publication__609': 2023, 'trimestre_publication__609': 3, 'date_publication__610': datetime.date(2023, 6, 15), 'mois_publication__610': 6, 'annee_publication__610': 2023, 'trimestre_publication__610': 2, 'date_publication__611': datetime.date(2023, 1, 29), 'mois_publication__611': 1, 'annee_publication__611': 2023, 'trimestre_publication__611': 1, 'date_publication__612': datetime.date(2024, 8, 1), 'mois_publication__612': 8, 'annee_publication__612': 2024, 'trimestre_publication__612': 3, 'date_publication__613': datetime.date(2023, 12, 15), 'mois_publication__613': 12, 'annee_publication__613': 2023, 'trimestre_publication__613': 4, 'date_publication__614': datetime.date(2023, 8, 22), 'mois_publication__614': 8, 'annee_publication__614': 2023, 'trimestre_publication__614': 3, 'date_publication__615': datetime.date(2024, 1, 31), 'mois_publication__615': 1, 'annee_publication__615': 2024, 'trimestre_publication__615': 1, 'date_publication__616': datetime.date(2023, 7, 6), 'mois_publication__616': 7, 'annee_publication__616': 2023, 'trimestre_publication__616': 3, 'date_publication__617': datetime.date(2024, 9, 6), 'mois_publication__617': 9, 'annee_publication__617': 2024, 'trimestre_publication__617': 3, 'date_publication__618': datetime.date(2024, 8, 16), 'mois_publication__618': 8, 'annee_publication__618': 2024, 'trimestre_publication__618': 3, 'date_publication__619': datetime.date(2024, 2, 15), 'mois_publication__619': 2, 'annee_publication__619': 2024, 'trimestre_publication__619': 1, 'date_publication__620': datetime.date(2024, 10, 22), 'mois_publication__620': 10, 'annee_publication__620': 2024, 'trimestre_publication__620': 4, 'date_publication__621': datetime.date(2023, 8, 30), 'mois_publication__621': 8, 'annee_publication__621': 2023, 'trimestre_publication__621': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2125, in _exec_insertmany_context
+    dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: ERREUR:  la colonne « annee_publication » de la relation « dim_date » n'existe pas
+LINE 1: INSERT INTO bi_schema.dim_date (date_publication, annee_publ...
+                                                          ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1679, in execute
+    return execute_function(sql, *args)
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1844, in _execute_context
+    return self._exec_insertmany_context(dialect, context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2133, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e,
+        ^^
+    ...<4 lines>...
+        is_sub_exec=True,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2125, in _exec_insertmany_context
+    dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedColumn) ERREUR:  la colonne « annee_publication » de la relation « dim_date » n'existe pas
+LINE 1: INSERT INTO bi_schema.dim_date (date_publication, annee_publ...
+                                                          ^
+
+[SQL: INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (%(date_publication__0)s, %(annee_publication__0)s, %(mois_publication__0)s, %(trimestre_publication__0)s), (%(date_publication__1)s, ... 71477 characters truncated ... ation__621)s, %(annee_publication__621)s, %(mois_publication__621)s, %(trimestre_publication__621)s)]
+[parameters: {'date_publication__0': datetime.date(2023, 5, 5), 'mois_publication__0': 5, 'annee_publication__0': 2023, 'trimestre_publication__0': 2, 'date_publication__1': datetime.date(2023, 8, 20), 'mois_publication__1': 8, 'annee_publication__1': 2023, 'trimestre_publication__1': 3, 'date_publication__2': datetime.date(2023, 6, 20), 'mois_publication__2': 6, 'annee_publication__2': 2023, 'trimestre_publication__2': 2, 'date_publication__3': datetime.date(2024, 1, 21), 'mois_publication__3': 1, 'annee_publication__3': 2024, 'trimestre_publication__3': 1, 'date_publication__4': datetime.date(2024, 3, 19), 'mois_publication__4': 3, 'annee_publication__4': 2024, 'trimestre_publication__4': 1, 'date_publication__5': datetime.date(2023, 6, 12), 'mois_publication__5': 6, 'annee_publication__5': 2023, 'trimestre_publication__5': 2, 'date_publication__6': datetime.date(2023, 8, 17), 'mois_publication__6': 8, 'annee_publication__6': 2023, 'trimestre_publication__6': 3, 'date_publication__7': datetime.date(2024, 10, 16), 'mois_publication__7': 10, 'annee_publication__7': 2024, 'trimestre_publication__7': 4, 'date_publication__8': datetime.date(2024, 9, 12), 'mois_publication__8': 9, 'annee_publication__8': 2024, 'trimestre_publication__8': 3, 'date_publication__9': datetime.date(2023, 12, 8), 'mois_publication__9': 12, 'annee_publication__9': 2023, 'trimestre_publication__9': 4, 'date_publication__10': datetime.date(2023, 2, 4), 'mois_publication__10': 2, 'annee_publication__10': 2023, 'trimestre_publication__10': 1, 'date_publication__11': datetime.date(2024, 2, 12), 'mois_publication__11': 2, 'annee_publication__11': 2024, 'trimestre_publication__11': 1, 'date_publication__12': datetime.date(2023, 7, 15), 'mois_publication__12': 7 ... 2388 parameters truncated ... 'annee_publication__609': 2023, 'trimestre_publication__609': 3, 'date_publication__610': datetime.date(2023, 6, 15), 'mois_publication__610': 6, 'annee_publication__610': 2023, 'trimestre_publication__610': 2, 'date_publication__611': datetime.date(2023, 1, 29), 'mois_publication__611': 1, 'annee_publication__611': 2023, 'trimestre_publication__611': 1, 'date_publication__612': datetime.date(2024, 8, 1), 'mois_publication__612': 8, 'annee_publication__612': 2024, 'trimestre_publication__612': 3, 'date_publication__613': datetime.date(2023, 12, 15), 'mois_publication__613': 12, 'annee_publication__613': 2023, 'trimestre_publication__613': 4, 'date_publication__614': datetime.date(2023, 8, 22), 'mois_publication__614': 8, 'annee_publication__614': 2023, 'trimestre_publication__614': 3, 'date_publication__615': datetime.date(2024, 1, 31), 'mois_publication__615': 1, 'annee_publication__615': 2024, 'trimestre_publication__615': 1, 'date_publication__616': datetime.date(2023, 7, 6), 'mois_publication__616': 7, 'annee_publication__616': 2023, 'trimestre_publication__616': 3, 'date_publication__617': datetime.date(2024, 9, 6), 'mois_publication__617': 9, 'annee_publication__617': 2024, 'trimestre_publication__617': 3, 'date_publication__618': datetime.date(2024, 8, 16), 'mois_publication__618': 8, 'annee_publication__618': 2024, 'trimestre_publication__618': 3, 'date_publication__619': datetime.date(2024, 2, 15), 'mois_publication__619': 2, 'annee_publication__619': 2024, 'trimestre_publication__619': 1, 'date_publication__620': datetime.date(2024, 10, 22), 'mois_publication__620': 10, 'annee_publication__620': 2024, 'trimestre_publication__620': 4, 'date_publication__621': datetime.date(2023, 8, 30), 'mois_publication__621': 8, 'annee_publication__621': 2023, 'trimestre_publication__621': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\darkom_bi\warehouse.py", line 49, in load_bi
+    dim_date.to_sql(
+    ~~~~~~~~~~~~~~~^
+        "dim_date", conn,  # \u2705 \u0627\u0633\u062a\u062e\u062f\u0645 conn \u0648\u0644\u064a\u0633 engine
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        index=False
+        ^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\core\generic.py", line 3052, in to_sql
+    return sql.to_sql(
+           ~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<8 lines>...
+        method=method,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 841, in to_sql
+    return pandas_sql.to_sql(
+           ~~~~~~~~~~~~~~~~~^
+        frame,
+        ^^^^^^
+    ...<9 lines>...
+        **engine_kwargs,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 2037, in to_sql
+    total_inserted = sql_engine.insert_records(
+        table=table,
+    ...<7 lines>...
+        **engine_kwargs,
+    )
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1571, in insert_records
+    return table.insert(chunksize=chunksize, method=method)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1122, in insert
+    num_inserted = exec_insert(conn, keys, chunk_iter)
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1014, in _execute_insert
+    result = self.pd_sql.execute(self.table.insert(), data)
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1681, in execute
+    raise DatabaseError(f"Execution failed on sql '{sql}': {exc}") from exc
+pandas.errors.DatabaseError: Execution failed on sql 'INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (:date_publication, :annee_publication, :mois_publication, :trimestre_publication)': (psycopg2.errors.UndefinedColumn) ERREUR:  la colonne « annee_publication » de la relation « dim_date » n'existe pas
+LINE 1: INSERT INTO bi_schema.dim_date (date_publication, annee_publ...
+                                                          ^
+
+[SQL: INSERT INTO bi_schema.dim_date (date_publication, annee_publication, mois_publication, trimestre_publication) VALUES (%(date_publication__0)s, %(annee_publication__0)s, %(mois_publication__0)s, %(trimestre_publication__0)s), (%(date_publication__1)s, ... 71477 characters truncated ... ation__621)s, %(annee_publication__621)s, %(mois_publication__621)s, %(trimestre_publication__621)s)]
+[parameters: {'date_publication__0': datetime.date(2023, 5, 5), 'mois_publication__0': 5, 'annee_publication__0': 2023, 'trimestre_publication__0': 2, 'date_publication__1': datetime.date(2023, 8, 20), 'mois_publication__1': 8, 'annee_publication__1': 2023, 'trimestre_publication__1': 3, 'date_publication__2': datetime.date(2023, 6, 20), 'mois_publication__2': 6, 'annee_publication__2': 2023, 'trimestre_publication__2': 2, 'date_publication__3': datetime.date(2024, 1, 21), 'mois_publication__3': 1, 'annee_publication__3': 2024, 'trimestre_publication__3': 1, 'date_publication__4': datetime.date(2024, 3, 19), 'mois_publication__4': 3, 'annee_publication__4': 2024, 'trimestre_publication__4': 1, 'date_publication__5': datetime.date(2023, 6, 12), 'mois_publication__5': 6, 'annee_publication__5': 2023, 'trimestre_publication__5': 2, 'date_publication__6': datetime.date(2023, 8, 17), 'mois_publication__6': 8, 'annee_publication__6': 2023, 'trimestre_publication__6': 3, 'date_publication__7': datetime.date(2024, 10, 16), 'mois_publication__7': 10, 'annee_publication__7': 2024, 'trimestre_publication__7': 4, 'date_publication__8': datetime.date(2024, 9, 12), 'mois_publication__8': 9, 'annee_publication__8': 2024, 'trimestre_publication__8': 3, 'date_publication__9': datetime.date(2023, 12, 8), 'mois_publication__9': 12, 'annee_publication__9': 2023, 'trimestre_publication__9': 4, 'date_publication__10': datetime.date(2023, 2, 4), 'mois_publication__10': 2, 'annee_publication__10': 2023, 'trimestre_publication__10': 1, 'date_publication__11': datetime.date(2024, 2, 12), 'mois_publication__11': 2, 'annee_publication__11': 2024, 'trimestre_publication__11': 1, 'date_publication__12': datetime.date(2023, 7, 15), 'mois_publication__12': 7 ... 2388 parameters truncated ... 'annee_publication__609': 2023, 'trimestre_publication__609': 3, 'date_publication__610': datetime.date(2023, 6, 15), 'mois_publication__610': 6, 'annee_publication__610': 2023, 'trimestre_publication__610': 2, 'date_publication__611': datetime.date(2023, 1, 29), 'mois_publication__611': 1, 'annee_publication__611': 2023, 'trimestre_publication__611': 1, 'date_publication__612': datetime.date(2024, 8, 1), 'mois_publication__612': 8, 'annee_publication__612': 2024, 'trimestre_publication__612': 3, 'date_publication__613': datetime.date(2023, 12, 15), 'mois_publication__613': 12, 'annee_publication__613': 2023, 'trimestre_publication__613': 4, 'date_publication__614': datetime.date(2023, 8, 22), 'mois_publication__614': 8, 'annee_publication__614': 2023, 'trimestre_publication__614': 3, 'date_publication__615': datetime.date(2024, 1, 31), 'mois_publication__615': 1, 'annee_publication__615': 2024, 'trimestre_publication__615': 1, 'date_publication__616': datetime.date(2023, 7, 6), 'mois_publication__616': 7, 'annee_publication__616': 2023, 'trimestre_publication__616': 3, 'date_publication__617': datetime.date(2024, 9, 6), 'mois_publication__617': 9, 'annee_publication__617': 2024, 'trimestre_publication__617': 3, 'date_publication__618': datetime.date(2024, 8, 16), 'mois_publication__618': 8, 'annee_publication__618': 2024, 'trimestre_publication__618': 3, 'date_publication__619': datetime.date(2024, 2, 15), 'mois_publication__619': 2, 'annee_publication__619': 2024, 'trimestre_publication__619': 1, 'date_publication__620': datetime.date(2024, 10, 22), 'mois_publication__620': 10, 'annee_publication__620': 2024, 'trimestre_publication__620': 4, 'date_publication__621': datetime.date(2023, 8, 30), 'mois_publication__621': 8, 'annee_publication__621': 2023, 'trimestre_publication__621': 3}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-05-20 15:06:33,484 - INFO - START BI LOAD
+2026-05-20 15:06:33,769 - INFO - dim_date: 622 rows inserted
+2026-05-20 15:06:33,800 - INFO - dim_location: 47 rows inserted
+2026-05-20 15:06:33,832 - INFO - dim_bien: 85 rows inserted
+2026-05-20 15:06:33,832 - INFO - \u2705 DIMENSIONS LOADED
+2026-05-20 15:06:34,197 - ERROR - \u274c BI LOAD ERROR: Execution failed on sql 'INSERT INTO bi_schema.fact_annonces (annonce_id, date_id, location_id, bien_id, prix_dh, surface_m2, nb_chambres, nb_salles_bain, etage, annee_construction, prix_m2, age_bien) VALUES (:annonce_id, :date_id, :location_id, :bien_id, :prix_dh, :surface_m2, :nb_chambres, :nb_salles_bain, :etage, :annee_construction, :prix_m2, :age_bien)': (psycopg2.errors.UniqueViolation) ERREUR:  la valeur d'une clé dupliquée rompt la contrainte unique « fact_annonces_pkey »
+DETAIL:  La clé « (annonce_id)=(ANO000343) » existe déjà.
+
+[SQL: INSERT INTO bi_schema.fact_annonces (annonce_id, date_id, location_id, bien_id, prix_dh, surface_m2, nb_chambres, nb_salles_bain, etage, annee_construction, prix_m2, age_bien) VALUES (%(annonce_id__0)s, %(date_id__0)s, %(location_id__0)s, %(bien_id__ ... 247511 characters truncated ... alles_bain__999)s, %(etage__999)s, %(annee_construction__999)s, %(prix_m2__999)s, %(age_bien__999)s)]
+[parameters: {'date_id__0': 1, 'prix_dh__0': 811401.04, 'annee_construction__0': 2014, 'nb_chambres__0': 0, 'annonce_id__0': 'ANO000343', 'nb_salles_bain__0': 0, 'location_id__0': 1, 'surface_m2__0': 314.4, 'prix_m2__0': 2580.79, 'age_bien__0': 12, 'etage__0': 0, 'bien_id__0': 1, 'date_id__1': 1, 'prix_dh__1': 811401.04, 'annee_construction__1': 2014, 'nb_chambres__1': 0, 'annonce_id__1': 'ANO000343', 'nb_salles_bain__1': 0, 'location_id__1': 1, 'surface_m2__1': 314.4, 'prix_m2__1': 2580.79, 'age_bien__1': 12, 'etage__1': 0, 'bien_id__1': 33, 'date_id__2': 1, 'prix_dh__2': 811401.04, 'annee_construction__2': 2014, 'nb_chambres__2': 0, 'annonce_id__2': 'ANO000343', 'nb_salles_bain__2': 0, 'location_id__2': 1, 'surface_m2__2': 314.4, 'prix_m2__2': 2580.79, 'age_bien__2': 12, 'etage__2': 0, 'bien_id__2': 38, 'date_id__3': 1, 'prix_dh__3': 811401.04, 'annee_construction__3': 2014, 'nb_chambres__3': 0, 'annonce_id__3': 'ANO000343', 'nb_salles_bain__3': 0, 'location_id__3': 1, 'surface_m2__3': 314.4, 'prix_m2__3': 2580.79, 'age_bien__3': 12, 'etage__3': 0, 'bien_id__3': 45, 'date_id__4': 1, 'prix_dh__4': 811401.04 ... 11900 parameters truncated ... 'etage__995': 5, 'bien_id__995': 34, 'date_id__996': 116, 'prix_dh__996': 3201.3, 'annee_construction__996': 2007, 'nb_chambres__996': 4, 'annonce_id__996': 'ANO001105', 'nb_salles_bain__996': 3, 'location_id__996': 29, 'surface_m2__996': 59.63, 'prix_m2__996': 53.69, 'age_bien__996': 19, 'etage__996': 5, 'bien_id__996': 42, 'date_id__997': 116, 'prix_dh__997': 3201.3, 'annee_construction__997': 2007, 'nb_chambres__997': 4, 'annonce_id__997': 'ANO001105', 'nb_salles_bain__997': 3, 'location_id__997': 29, 'surface_m2__997': 59.63, 'prix_m2__997': 53.69, 'age_bien__997': 19, 'etage__997': 5, 'bien_id__997': 43, 'date_id__998': 116, 'prix_dh__998': 3201.3, 'annee_construction__998': 2007, 'nb_chambres__998': 4, 'annonce_id__998': 'ANO001105', 'nb_salles_bain__998': 3, 'location_id__998': 29, 'surface_m2__998': 59.63, 'prix_m2__998': 53.69, 'age_bien__998': 19, 'etage__998': 5, 'bien_id__998': 50, 'date_id__999': 116, 'prix_dh__999': 3201.3, 'annee_construction__999': 2007, 'nb_chambres__999': 4, 'annonce_id__999': 'ANO001105', 'nb_salles_bain__999': 3, 'location_id__999': 29, 'surface_m2__999': 59.63, 'prix_m2__999': 53.69, 'age_bien__999': 19, 'etage__999': 5, 'bien_id__999': 51}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2125, in _exec_insertmany_context
+    dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UniqueViolation: ERREUR:  la valeur d'une clé dupliquée rompt la contrainte unique « fact_annonces_pkey »
+DETAIL:  La clé « (annonce_id)=(ANO000343) » existe déjà.
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1679, in execute
+    return execute_function(sql, *args)
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1844, in _execute_context
+    return self._exec_insertmany_context(dialect, context)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2133, in _exec_insertmany_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e,
+        ^^
+    ...<4 lines>...
+        is_sub_exec=True,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2125, in _exec_insertmany_context
+    dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (psycopg2.errors.UniqueViolation) ERREUR:  la valeur d'une clé dupliquée rompt la contrainte unique « fact_annonces_pkey »
+DETAIL:  La clé « (annonce_id)=(ANO000343) » existe déjà.
+
+[SQL: INSERT INTO bi_schema.fact_annonces (annonce_id, date_id, location_id, bien_id, prix_dh, surface_m2, nb_chambres, nb_salles_bain, etage, annee_construction, prix_m2, age_bien) VALUES (%(annonce_id__0)s, %(date_id__0)s, %(location_id__0)s, %(bien_id__ ... 247511 characters truncated ... alles_bain__999)s, %(etage__999)s, %(annee_construction__999)s, %(prix_m2__999)s, %(age_bien__999)s)]
+[parameters: {'date_id__0': 1, 'prix_dh__0': 811401.04, 'annee_construction__0': 2014, 'nb_chambres__0': 0, 'annonce_id__0': 'ANO000343', 'nb_salles_bain__0': 0, 'location_id__0': 1, 'surface_m2__0': 314.4, 'prix_m2__0': 2580.79, 'age_bien__0': 12, 'etage__0': 0, 'bien_id__0': 1, 'date_id__1': 1, 'prix_dh__1': 811401.04, 'annee_construction__1': 2014, 'nb_chambres__1': 0, 'annonce_id__1': 'ANO000343', 'nb_salles_bain__1': 0, 'location_id__1': 1, 'surface_m2__1': 314.4, 'prix_m2__1': 2580.79, 'age_bien__1': 12, 'etage__1': 0, 'bien_id__1': 33, 'date_id__2': 1, 'prix_dh__2': 811401.04, 'annee_construction__2': 2014, 'nb_chambres__2': 0, 'annonce_id__2': 'ANO000343', 'nb_salles_bain__2': 0, 'location_id__2': 1, 'surface_m2__2': 314.4, 'prix_m2__2': 2580.79, 'age_bien__2': 12, 'etage__2': 0, 'bien_id__2': 38, 'date_id__3': 1, 'prix_dh__3': 811401.04, 'annee_construction__3': 2014, 'nb_chambres__3': 0, 'annonce_id__3': 'ANO000343', 'nb_salles_bain__3': 0, 'location_id__3': 1, 'surface_m2__3': 314.4, 'prix_m2__3': 2580.79, 'age_bien__3': 12, 'etage__3': 0, 'bien_id__3': 45, 'date_id__4': 1, 'prix_dh__4': 811401.04 ... 11900 parameters truncated ... 'etage__995': 5, 'bien_id__995': 34, 'date_id__996': 116, 'prix_dh__996': 3201.3, 'annee_construction__996': 2007, 'nb_chambres__996': 4, 'annonce_id__996': 'ANO001105', 'nb_salles_bain__996': 3, 'location_id__996': 29, 'surface_m2__996': 59.63, 'prix_m2__996': 53.69, 'age_bien__996': 19, 'etage__996': 5, 'bien_id__996': 42, 'date_id__997': 116, 'prix_dh__997': 3201.3, 'annee_construction__997': 2007, 'nb_chambres__997': 4, 'annonce_id__997': 'ANO001105', 'nb_salles_bain__997': 3, 'location_id__997': 29, 'surface_m2__997': 59.63, 'prix_m2__997': 53.69, 'age_bien__997': 19, 'etage__997': 5, 'bien_id__997': 43, 'date_id__998': 116, 'prix_dh__998': 3201.3, 'annee_construction__998': 2007, 'nb_chambres__998': 4, 'annonce_id__998': 'ANO001105', 'nb_salles_bain__998': 3, 'location_id__998': 29, 'surface_m2__998': 59.63, 'prix_m2__998': 53.69, 'age_bien__998': 19, 'etage__998': 5, 'bien_id__998': 50, 'date_id__999': 116, 'prix_dh__999': 3201.3, 'annee_construction__999': 2007, 'nb_chambres__999': 4, 'annonce_id__999': 'ANO001105', 'nb_salles_bain__999': 3, 'location_id__999': 29, 'surface_m2__999': 59.63, 'prix_m2__999': 53.69, 'age_bien__999': 19, 'etage__999': 5, 'bien_id__999': 51}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\darkom_bi\warehouse.py", line 166, in load_bi
+    fact_final.to_sql(
+    ~~~~~~~~~~~~~~~~~^
+        "fact_annonces", conn,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        index=False
+        ^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\core\generic.py", line 3052, in to_sql
+    return sql.to_sql(
+           ~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<8 lines>...
+        method=method,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 841, in to_sql
+    return pandas_sql.to_sql(
+           ~~~~~~~~~~~~~~~~~^
+        frame,
+        ^^^^^^
+    ...<9 lines>...
+        **engine_kwargs,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 2037, in to_sql
+    total_inserted = sql_engine.insert_records(
+        table=table,
+    ...<7 lines>...
+        **engine_kwargs,
+    )
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1571, in insert_records
+    return table.insert(chunksize=chunksize, method=method)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1122, in insert
+    num_inserted = exec_insert(conn, keys, chunk_iter)
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1014, in _execute_insert
+    result = self.pd_sql.execute(self.table.insert(), data)
+  File "C:\Users\pc\Desktop\darkom_bi\venv\Lib\site-packages\pandas\io\sql.py", line 1681, in execute
+    raise DatabaseError(f"Execution failed on sql '{sql}': {exc}") from exc
+pandas.errors.DatabaseError: Execution failed on sql 'INSERT INTO bi_schema.fact_annonces (annonce_id, date_id, location_id, bien_id, prix_dh, surface_m2, nb_chambres, nb_salles_bain, etage, annee_construction, prix_m2, age_bien) VALUES (:annonce_id, :date_id, :location_id, :bien_id, :prix_dh, :surface_m2, :nb_chambres, :nb_salles_bain, :etage, :annee_construction, :prix_m2, :age_bien)': (psycopg2.errors.UniqueViolation) ERREUR:  la valeur d'une clé dupliquée rompt la contrainte unique « fact_annonces_pkey »
+DETAIL:  La clé « (annonce_id)=(ANO000343) » existe déjà.
+
+[SQL: INSERT INTO bi_schema.fact_annonces (annonce_id, date_id, location_id, bien_id, prix_dh, surface_m2, nb_chambres, nb_salles_bain, etage, annee_construction, prix_m2, age_bien) VALUES (%(annonce_id__0)s, %(date_id__0)s, %(location_id__0)s, %(bien_id__ ... 247511 characters truncated ... alles_bain__999)s, %(etage__999)s, %(annee_construction__999)s, %(prix_m2__999)s, %(age_bien__999)s)]
+[parameters: {'date_id__0': 1, 'prix_dh__0': 811401.04, 'annee_construction__0': 2014, 'nb_chambres__0': 0, 'annonce_id__0': 'ANO000343', 'nb_salles_bain__0': 0, 'location_id__0': 1, 'surface_m2__0': 314.4, 'prix_m2__0': 2580.79, 'age_bien__0': 12, 'etage__0': 0, 'bien_id__0': 1, 'date_id__1': 1, 'prix_dh__1': 811401.04, 'annee_construction__1': 2014, 'nb_chambres__1': 0, 'annonce_id__1': 'ANO000343', 'nb_salles_bain__1': 0, 'location_id__1': 1, 'surface_m2__1': 314.4, 'prix_m2__1': 2580.79, 'age_bien__1': 12, 'etage__1': 0, 'bien_id__1': 33, 'date_id__2': 1, 'prix_dh__2': 811401.04, 'annee_construction__2': 2014, 'nb_chambres__2': 0, 'annonce_id__2': 'ANO000343', 'nb_salles_bain__2': 0, 'location_id__2': 1, 'surface_m2__2': 314.4, 'prix_m2__2': 2580.79, 'age_bien__2': 12, 'etage__2': 0, 'bien_id__2': 38, 'date_id__3': 1, 'prix_dh__3': 811401.04, 'annee_construction__3': 2014, 'nb_chambres__3': 0, 'annonce_id__3': 'ANO000343', 'nb_salles_bain__3': 0, 'location_id__3': 1, 'surface_m2__3': 314.4, 'prix_m2__3': 2580.79, 'age_bien__3': 12, 'etage__3': 0, 'bien_id__3': 45, 'date_id__4': 1, 'prix_dh__4': 811401.04 ... 11900 parameters truncated ... 'etage__995': 5, 'bien_id__995': 34, 'date_id__996': 116, 'prix_dh__996': 3201.3, 'annee_construction__996': 2007, 'nb_chambres__996': 4, 'annonce_id__996': 'ANO001105', 'nb_salles_bain__996': 3, 'location_id__996': 29, 'surface_m2__996': 59.63, 'prix_m2__996': 53.69, 'age_bien__996': 19, 'etage__996': 5, 'bien_id__996': 42, 'date_id__997': 116, 'prix_dh__997': 3201.3, 'annee_construction__997': 2007, 'nb_chambres__997': 4, 'annonce_id__997': 'ANO001105', 'nb_salles_bain__997': 3, 'location_id__997': 29, 'surface_m2__997': 59.63, 'prix_m2__997': 53.69, 'age_bien__997': 19, 'etage__997': 5, 'bien_id__997': 43, 'date_id__998': 116, 'prix_dh__998': 3201.3, 'annee_construction__998': 2007, 'nb_chambres__998': 4, 'annonce_id__998': 'ANO001105', 'nb_salles_bain__998': 3, 'location_id__998': 29, 'surface_m2__998': 59.63, 'prix_m2__998': 53.69, 'age_bien__998': 19, 'etage__998': 5, 'bien_id__998': 50, 'date_id__999': 116, 'prix_dh__999': 3201.3, 'annee_construction__999': 2007, 'nb_chambres__999': 4, 'annonce_id__999': 'ANO001105', 'nb_salles_bain__999': 3, 'location_id__999': 29, 'surface_m2__999': 59.63, 'prix_m2__999': 53.69, 'age_bien__999': 19, 'etage__999': 5, 'bien_id__999': 51}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-20 15:09:02,119 - INFO - START BI LOAD
+2026-05-20 15:09:02,461 - INFO - dim_date: 622 rows inserted
+2026-05-20 15:09:02,497 - INFO - dim_location: 47 rows inserted
+2026-05-20 15:09:02,536 - INFO - dim_bien: 85 rows inserted
+2026-05-20 15:09:02,537 - INFO - \u2705 DIMENSIONS LOADED SUCCESSFULLY
+2026-05-20 15:09:02,799 - INFO - \u2705 FACT LOADED: 1413 unique rows inserted
